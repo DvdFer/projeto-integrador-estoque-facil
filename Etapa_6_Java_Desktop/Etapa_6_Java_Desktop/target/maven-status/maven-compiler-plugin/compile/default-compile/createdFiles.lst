@@ -1,0 +1,6 @@
+br\com\senac\estoque\service\EstoqueService.class
+br\com\senac\estoque\ui\ConsoleApp.class
+br\com\senac\estoque\service\CalculadoraVenda.class
+br\com\senac\estoque\model\Produto.class
+br\com\senac\estoque\repository\ProdutoRepository.class
+br\com\senac\estoque\repository\ProdutoRepositoryMemoria.class
